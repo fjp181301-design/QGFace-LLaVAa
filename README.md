@@ -89,11 +89,11 @@ Due to dataset license restrictions, the original datasets are not redistributed
 
 If you find this repository useful, please cite our work:
 
-```bibtex
+```
 @article{feng2026qgfacellava,
   title={QGFace-LLaVA: Quality-Aware Controlled Fusion of Structured Side Information for Face Analysis under Imperfect Metadata},
   author={Feng, Jinping and Xu, Nan and Li, Xi and Fu, Zhongtao and Xiao, Zhenhua and Huang, Zhenghua},
-  journal={Scientific Reports},
+  note={Manuscript under review},
   year={2026}
 }
 ```
